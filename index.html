@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python Masterclass | Základy pro BOŘCE</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">PYTHON<span class="highlight">MASTER</span></div>
+        <div class="nav-links">
+            <a href="#promenne">Proměnné</a>
+            <a href="#podminky">Podmínky</a>
+            <a href="#cykly">Cykly</a>
+            <a href="#kviz" class="btn-nav">Spustit Kvíz</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Ovládni <span class="gradient-text">Python</span></h1>
+            <p class="subtitle">Interaktivní průvodce pro ty, kteří chtějí psát kód jako BOREC.</p>
+            <a href="#promenne" class="btn-primary">Začít Učit</a>
+        </div>
+        <div class="hero-image">
+            <div class="code-card floating">
+                <pre><code class="language-python">if student == "BOREC":
+    grade = 1
+    print("Skvělá práce!")
+else:
+    study_harder()</code></pre>
+            </div>
+            <!-- Placeholder for the generated image if we decide to use it as bg or separate element -->
+        </div>
+    </header>
+
+    <main>
+        <section id="promenne" class="topic">
+            <div class="container">
+                <h2>1. Proměnné a Počítání</h2>
+                <p class="intro">Python je skvělá kalkulačka. Ale pozor na rozdíly mezi dělením!</p>
+                
+                <div class="grid-2">
+                    <div class="card">
+                        <h3>Typy dělení</h3>
+                        <ul class="concept-list">
+                            <li><code>/</code> <span class="desc">Klasické dělení (vždy vrací float)</span></li>
+                            <li><code>//</code> <span class="desc">Celočíselné dělení (ořízne desetiny)</span></li>
+                            <li><code>%</code> <span class="desc">Zbytek po dělení (modulo)</span></li>
+                        </ul>
+                    </div>
+                    <div class="card code-preview">
+                        <div class="code-header">example.py</div>
+                        <pre><code class="language-python">a = 7
+b = 2
+
+print(a / b)   # 3.5
+print(a // b)  # 3
+print(a % b)   # 1</code></pre>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="podminky" class="topic alt-bg">
+            <div class="container">
+                <h2>2. Podmínky a Logika</h2>
+                <p class="intro">Rozhodování je základ. Python umí řetězit porovnání, což je super!</p>
+
+                <div class="grid-2">
+                    <div class="card code-preview">
+                        <div class="code-header">logic.py</div>
+                        <pre><code class="language-python">vek = 15
+
+# Pythonická krása:
+if 10 <= vek <= 20:
+    print("Jsi teenager")
+
+# Ekvivalent k:
+# if vek >= 10 and vek <= 20: ...</code></pre>
+                    </div>
+                    <div class="card">
+                        <h3>Logické operátory</h3>
+                        <ul class="concept-list">
+                            <li><code>and</code> <span class="desc">Platí obě strany</span></li>
+                            <li><code>or</code> <span class="desc">Platí alespoň jedna strana</span></li>
+                            <li><code>not</code> <span class="desc">Negace (opak)</span></li>
+                        </ul>
+                        <div class="tip-box">
+                            <strong>Pro Tip:</strong> Nezapomeň na dvojtečku <code>:</code> na konci řádku s <code>if</code>, <code>elif</code> nebo <code>else</code>!
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="cykly" class="topic">
+            <div class="container">
+                <h2>3. Cykly a Range</h2>
+                <p class="intro">Opakování je matka moudrosti... a základ programování.</p>
+
+                <div class="card full-width">
+                    <h3>Funkce <code>range(start, stop, step)</code></h3>
+                    <div class="range-viz">
+                        <div class="range-item">Start: <strong>Včetně</strong></div>
+                        <div class="range-arrow">➜</div>
+                        <div class="range-item">Stop: <strong>Bez</strong></div>
+                        <div class="range-arrow">➜</div>
+                        <div class="range-item">Krok: <strong>Volitelný</strong></div>
+                    </div>
+                    <pre><code class="language-python"># 10, 8, 6 (10 až 5, krok -2)
+for i in range(10, 5, -2):
+    print(i, end=" ") </code></pre>
+                </div>
+            </div>
+        </section>
+
+        <section id="vystup" class="topic alt-bg">
+            <div class="container">
+                <h2>4. Print Mastery</h2>
+                <p class="intro">Ovládni výstup na konzoli.</p>
+                <div class="grid-3">
+                    <div class="card mini">
+                        <h3>sep="..."</h3>
+                        <p>Oddělovač mezi argumenty.</p>
+                        <code>print(1, 2, sep="-")</code>
+                        <div class="output">1-2</div>
+                    </div>
+                    <div class="card mini">
+                        <h3>end="..."</h3>
+                        <p>Co se napíše na konec (místo enteru).</p>
+                        <code>print("A", end="")</code>
+                        <div class="output">A (bez odřádkování)</div>
+                    </div>
+                    <div class="card mini">
+                        <h3>\n a \t</h3>
+                        <p>Specíální znaky.</p>
+                        <code>\n = nový řádek<br>\t = tabulátor</code>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="kviz" class="quiz-section">
+            <div class="container">
+                <h2>Otestuj se!</h2>
+                <div id="quiz-container">
+                    <!-- Quiz injected by JS -->
+                    <button id="start-quiz" class="btn-primary">Spustit Rychlý Test</button>
+                    <div id="quiz-content" class="hidden">
+                        <div id="question-box"></div>
+                        <div id="options-box"></div>
+                        <div id="feedback"></div>
+                        <button id="next-btn" class="btn-secondary hidden">Další</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Vytvořeno pro budoucí Python programátory. 2026.</p>
+    </footer>
+
+</body>
+</html>
